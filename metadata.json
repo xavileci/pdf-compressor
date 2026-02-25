@@ -1,0 +1,5 @@
+{
+  "name": "Compresor de PDF",
+  "description": "Aplicación web para comprimir archivos PDF localmente en el navegador.",
+  "requestFramePermissions": []
+}
